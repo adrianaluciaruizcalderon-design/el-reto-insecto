@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulación Multivariable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">EL RETO INSECTO</div>
+        <div class="menu">
+            <button onclick="setMode(23)">23</button>
+            <button onclick="setMode(24)">24</button>
+            <button onclick="setMode(39)">39</button>
+            <button onclick="setMode(40)">40</button>
+            <button onclick="setMode(41)">41</button>
+        </div>
+    </nav>
+    <div id="controls23" style="display:none; color:white;">
+        <label>Gradiente 23:</label>
+        <select onchange="setGrad23(this.value)">
+            <option value="max">Máximo</option>
+            <option value="min">Mínimo</option>
+        </select>
+    </div>
+    <div id="controls24" style="color:white; padding:10px; display:none;">
+        <label>Gradiente:</label>
+        <select onchange="setGrad23(this.value)">
+            <option value="max">Máximo</option>
+            <option value="min">Mínimo</option>
+        </select>
+    </div>  
+
+    <div class="controls">
+        <label>Gradiente máximo (x,y):</label>
+        <input id="maxX" type="number" placeholder="x">
+        <input id="maxY" type="number" placeholder="y">
+        <button onclick="setCustomMax()">Mostrar</button>
+
+        <br><br>
+
+        <label>Gradiente mínimo (x,y):</label>
+        <input id="minX" type="number" placeholder="x">
+        <input id="minY" type="number" placeholder="y">
+        <button onclick="setCustomMin()">Mostrar</button>
+    </div>
+
+    <div class="container">
+        <canvas id="canvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
